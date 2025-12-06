@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>أ. حامد بن محمد الزين - فكرة جديدة</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --main: #00796b;
+      --accent: #c9b37e;
+      --bg: #fdfdfb;
+      --text: #202020;
+      --muted: #7c7c7c;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Almarai', sans-serif;
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      width: 95%;
+      max-width: 500px;
+      background: white;
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    }
+
+    .header {
+      background: var(--main);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+    }
+
+    .header p {
+      margin: 0;
+      font-size: 13px;
+      color: #d0f4f0;
+    }
+
+    .role {
+      background: #f7fdfc;
+      color: var(--main);
+      text-align: center;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 6px 0;
+      border-top: 1px solid #e0f1f0;
+      border-bottom: 1px solid #e0f1f0;
+    }
+
+    .info {
+      padding: 16px 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #f1f1f1;
+      padding-bottom: 6px;
+    }
+
+    .label {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .value {
+      font-size: 14px;
+      color: var(--text);
+      direction: ltr;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 20px;
+    }
+
+    .btn {
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 40px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      background: white;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .btn.call {
+      background: var(--main);
+      color: white;
+      border: none;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 14px 20px;
+      background: #fafafa;
+      border-top: 1px solid #eee;
+    }
+
+    .footer img {
+      width: 130px;
+      margin-bottom: 8px;
+    }
+
+    .footer div {
+      font-size: 13px;
+      font-weight: bold;
+      color: var(--main);
+    }
+
+    .footer small {
+      color: var(--muted);
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <h1>أ. حامد بن محمد الزين</h1>
+    <p>Hamed bin Mohammed Al-Zain</p>
+  </div>
+
+  <div class="role">
+    مدير العمليات | Chief Operating Officer (COO)
+  </div>
+
+  <div class="info">
+    <div class="info-row">
+      <div class="label">الجوال</div>
+      <div class="value">+966 51 012 8214</div>
+    </div>
+    <div class="info-row">
+      <div class="label">المكتب</div>
+      <div class="value">9200 29599</div>
+    </div>
+    <div class="info-row">
+      <div class="label">البريد</div>
+      <div class="value">h.zain@aqarati.com.sa</div>
+    </div>
+    <div class="info-row">
+      <div class="label">الموقع</div>
+      <div class="value">www.aqarati.com.sa</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a class="btn call" href="tel:+966510128214"><i class="fa-solid fa-phone"></i> اتصال</a>
+    <a class="btn" href="https://wa.me/966510128214"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+    <a class="btn" href="mailto:h.zain@aqarati.com.sa"><i class="fa-solid fa-envelope"></i> البريد</a>
+    <a class="btn" href="#" onclick="navigator.share({ title: 'بطاقة أ. حامد بن محمد الزين', text: 'بطاقة تواصل', url: window.location.href }); return false;"><i class="fa-solid fa-share-nodes"></i> مشاركة</a>
+  </div>
+
+  <div class="footer">
+    <img src="logo.png" alt="Logo">
+    <div>تحالف عقاراتي للاستثمار والتطوير العقاري</div>
+    <small>AQARATI REAL ESTATE & DEVELOPMENT CO.</small>
+  </div>
+</div>
+
+</body>
+</html>
